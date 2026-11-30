@@ -1,4 +1,4 @@
-[![MasterHead](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQysol-ZZQLmELd1qgm5y2NzoFM2_MeTOW8Bf_H2d_jo7vL_qFQlqPYvJA&s=10)](http://muntasirarafat.com)
+[![MasterHead](alone-night-space-planet-digital-art-2k-wallpaper-uhdpaper.com-132@5@r.jpg)](http://muntasirarafat.com)
 <h1 align="center">Hi 👋, I'm Muntasir Arafat</h1>
 <h3 align="center">A Tech Researcher, Builder & Full Stack Explorer</h3>
 
